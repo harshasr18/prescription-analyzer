@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🩺 Prescription Analyzer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="liquid-background">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <div class="app-container">
+    <header class="app-header">
+      <h1>🩺 Prescription Analyzer</h1>
+      <p>Upload your doctor's prescription and get it decoded instantly.</p>
+    </header>
+
+    <div class="upload-section">
+      <form id="upload-form">
+        <label for="prescription-input" class="upload-label">
+          <span class="icon">📷</span> Choose Prescription
+        </label>
+        <input type="file" id="prescription-input" accept="image/*" hidden required>
+        
+        <p id="file-name">No file chosen</p>
+        
+        <div id="preview-container" class="hidden">
+          <img id="image-preview" src="" alt="Prescription Preview">
+        </div>
+
+        <button type="submit" id="analyze-btn" class="analyze-btn" disabled>
+          ✨ Analyze Prescription
+        </button>
+      </form>
+    </div>
+
+    <div id="loading" class="hidden">
+      <div class="spinner"></div>
+      <p>Decoding handwriting...</p>
+    </div>
+
+    <div id="result-container" class="hidden">
+      </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
